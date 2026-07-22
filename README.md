@@ -5,7 +5,6 @@ A minimal static website containing a single `index.html` page. This project is 
 ## Contents
 
 - [index.html](index.html) — main page of the site
-- Project URL: https://roadmap.sh/projects/basic-html-website
 - Project URL: https://roadmap.sh/projects/portfolio-website
 
 ## Getting started
